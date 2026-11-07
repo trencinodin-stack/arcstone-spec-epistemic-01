@@ -1,0 +1,48 @@
+# Epistemic Network Protocol (ENP) Master Specification (`arcstone-spec-epistemic-01`)
+> Upstream Keystone Master Specification for Deterministic Admissibility Engineering (DAE) & Bounded Cognitive Invariants.
+> Operating Policy: Locked Protocol Baseline | C_ops == 0 | Read-Only Ground Truth
+
+- Anchor Hash: A-77-DELTA-SHIELD-LOCKED
+- Canonical Field Root: https://admissibilityscience.com (/llms.txt, /AGENTS.md)
+- Primary Keystone Suite DOI: 10.5281/zenodo.22665852
+- Master Canonical Errata: ARC-ERR-2026-001 (Zenodo DOI: 10.5281/zenodo.23069559)
+- Functorial Bridge Monograph: 10.5281/zenodo.23525986 (ARC-PUB-2026-DSG-BOOK3)
+
+## Axiomatic Invariant Taxonomy
+
+### System Invariants (I₁–I₃)
+- I₁ (Non-Authorization Safety): D(a) = DENY => Delta_external(a) = 0
+  Command Gate Formulation: Gate(a) = DENY => Command_actuator = 0
+- I₂ (Single-Use Capability Bounding): One Valid Claim => At Most One Actuation (Sum(CommittedEffects) <= 1)
+- I₃ (Producer Non-Provenance): Untrusted Producer != Protected Resource (Zero ambient authority)
+
+### Network Invariants (N₁–N₃)
+- N₁ (Non-Transitive Authority): Downstream sub-agents cannot inherit ambient authority across delegation boundaries.
+- N₂ (Epistemic Debt Containment): Internal scheduling rate-limiting clamp yielding POSIX 10 (FREEZE) when generation rates outpace verification.
+- N₃ (Multi-Sovereign Gate): Mandates independent cryptographic consensus / dual signatures for high-consequence state transitions.
+
+### Hardware & Substrate Bounds
+- Static Payload Memory Ceiling: S_max <= 4096B (#[no_std], zero dynamic heap allocation)
+- Real-Time Temporal Override: tau_override <= 11.99ms (soft ceiling 11.00ms, 5ms watchdog loops)
+- Sovereign Constancy: C_ops = 0 (Zero operational / founder drag)
+
+## Poset Dominance & Categorical Bridge (ARC-ERR-2026-001)
+- 6-Tier Operational Hierarchy (E):
+  BREACH (POSIX 40) > REFUSAL (POSIX 32) > CORRUPT (POSIX 30) > PWC (POSIX 12) > FREEZE (POSIX 10) > PASS (POSIX 0)
+- Pre-Ingress Severity Join-Semilattice (L):
+  L = {bot (PASS), l1 (PWC), l2 (CORRUPT), l3 (REFUSAL), top (BREACH)}
+- Covariant Functorial Bridge (Phi : L -> E):
+  Maps L faithfully into Im(Phi) = {0, 12, 30, 32, 40}
+- Endofunctorial Yield Invariant:
+  POSIX 10 (FREEZE) operates strictly outside Im(Phi) as an internal runtime scheduling clamp (tau_override <= 11.99ms). Pending Worker Clearance (PWC) is normatively locked exclusively to POSIX 12.
+
+## Machine-Legible Schemas
+- Epistemic Packet Schema: schemas/epistemic_packet.v1.json (Packet structure and Merkle payload bounds)
+- CFSR Header Wire Frame: schemas/cfsr_header.v1.json (64-byte packed little-endian binary header)
+- Governance Manifest Validator: schemas/manifest.schema.json (GOV-05 / MAN-001 compliance)
+
+## Downstream Ecosystem Implementations
+- Reference Substrate Execution: arcstone-continuity-core (v1.3.1-exec) — Path A #[no_std] Rust predicate & Coq invariants
+- Physical Execution Membrane: arcstone-triad-system (v1.2.0-hardened) — UEDO v1.2, eBPF socket filters, and ROS 2 Command MUX
+- Credentialing & Verification Benchmark: autodidactic-credential-sovereignty — ACS-1 to ACS-4 assurance suites
+- Boundary Proxy: arcstone-mcp-sidecar — Reference Model Context Protocol fail-closed proxy
