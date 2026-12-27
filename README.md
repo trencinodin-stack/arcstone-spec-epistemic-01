@@ -3,7 +3,7 @@
 
 **Status:** v1.3.1-LOCKED | **Lifecycle:** LOCKED / MASTER ANCHOR  
 **Anchor Hash:** `A-77-DELTA-SHIELD-LOCKED` | **Primary Suite DOI:** [10.5281/zenodo.22665852](https://doi.org/10.5281/zenodo.22665852) | **Master Errata DOI:** [10.5281/zenodo.23069559](https://doi.org/10.5281/zenodo.23069559) (ARC-ERR-2026-001)  
-**Functorial Bridge DOI:** [10.5281/zenodo.23525986](https://doi.org/10.5281/zenodo.23525986) (ARC-PUB-2026-DSG-BOOK3) | **Inverse Specification DOI:** [10.5281/zenodo.2357428](https://doi.org/10.5281/zenodo.2357428) (ARC-PUB-2026-INV01) | **AEA DOI:** [10.5281/zenodo.23602191](https://doi.org/10.5281/zenodo.23602191)
+**Functorial Bridge DOI:** [10.5281/zenodo.23525986](https://doi.org/10.5281/zenodo.23525986) (ARC-PUB-2026-DSG-BOOK3) | **Inverse Specification DOI:** [10.5281/zenodo.23574285](https://doi.org/10.5281/zenodo.23574285) (ARC-PUB-2026-INV01) *(4-repo scope; no re-tag)* | **AEA DOI:** [10.5281/zenodo.23602191](https://doi.org/10.5281/zenodo.23602191)
 
 ---
 
