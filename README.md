@@ -7,6 +7,8 @@
 
 ---
 
+> **Release Note:** Older text in the frozen 1.3.1-LOCKED release body (32e42a7) is superseded on main by ARC-ERR-2026-001 and the 4-repo scope note.
+
 ### Executive Overview
 
 **`ARC-SPEC-2026-EPISTEMIC-01`** defines the **Epistemic Network Protocol (ENP)**—an open, language-agnostic engineering standard for zero-trust, bounded cognitive execution in autonomous systems.
@@ -43,7 +45,7 @@ This repository functions as the **upstream keystone specification layer** for t
 
 ### Ecosystem Topology
 
-This specification governs the following conforming downstream implementations:
+This specification designates the following downstream repositories (publisher-asserted topology; not an independent conformance receipt):
 
 - [`arcstone-continuity-core`](https://github.com/trencinodin-stack/arcstone-continuity-core): Path A `#![no_std]` Rust Execution Engine & TS Test Harness.
 - [`arcstone-mcp-sidecar`](https://github.com/trencinodin-stack/arcstone-mcp-sidecar): Model Context Protocol Fail-Closed Execution Proxy.
