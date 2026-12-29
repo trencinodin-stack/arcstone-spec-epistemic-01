@@ -1,12 +1,13 @@
 # Epistemic Network Protocol (ENP) Master Specification (`arcstone-spec-epistemic-01`)
 > Upstream Keystone Master Specification for Deterministic Admissibility Engineering (DAE) & Bounded Cognitive Invariants.
-> Operating Policy: Locked Protocol Baseline | C_ops == 0 | Read-Only Ground Truth
+> Operating Policy: Locked Protocol Baseline | C_ops == 0 | Non-Binding Discovery Index (Publisher-Asserted)
 
 - Anchor Hash: A-77-DELTA-SHIELD-LOCKED
 - Canonical Field Root: https://admissibilityscience.com (/llms.txt, /AGENTS.md)
 - Primary Keystone Suite DOI: 10.5281/zenodo.22665852
 - Master Canonical Errata: ARC-ERR-2026-001 (Zenodo DOI: 10.5281/zenodo.23069559)
 - Functorial Bridge Monograph: 10.5281/zenodo.23525986 (ARC-PUB-2026-DSG-BOOK3)
+- Inverse Specification: 10.5281/zenodo.23574285 (ARC-PUB-2026-INV01, 4-repo scope)
 
 ## Axiomatic Invariant Taxonomy
 
@@ -41,8 +42,8 @@
 - CFSR Header Wire Frame: schemas/cfsr_header.v1.json (64-byte packed little-endian binary header)
 - Governance Manifest Validator: schemas/manifest.schema.json (GOV-05 / MAN-001 compliance)
 
-## Downstream Ecosystem Implementations
-- Reference Substrate Execution: arcstone-continuity-core (v1.3.1-exec) — Path A #[no_std] Rust predicate & Coq invariants
-- Physical Execution Membrane: arcstone-triad-system (v1.2.0-hardened) — UEDO v1.2, eBPF socket filters, and ROS 2 Command MUX
-- Credentialing & Verification Benchmark: autodidactic-credential-sovereignty — ACS-1 to ACS-4 assurance suites
-- Boundary Proxy: arcstone-mcp-sidecar — Reference Model Context Protocol fail-closed proxy
+## Designated Downstream Repositories (4-Repo Scope)
+- arcstone-continuity-core — Path A #[no_std] Rust Execution Engine & TS Test Harness
+- arcstone-mcp-sidecar — Model Context Protocol Fail-Closed Execution Proxy
+- arcstone-path-a-ingress-lab — Edge Pre-Filtering & Ingress Testbed
+- arcstone-adaptive-producer-lab — Upstream Candidate Generator & Evidence Lab

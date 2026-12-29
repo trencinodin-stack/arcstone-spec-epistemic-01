@@ -24,7 +24,7 @@ When generating or auditing code for downstream Arcstone modules, agents MUST en
    $$\text{BREACH (POSIX 40)} \succ \text{REFUSAL (POSIX 32)} \succ \text{CORRUPT (POSIX 30)} \succ \text{PWC (POSIX 12)} \succ \text{FREEZE (POSIX 10)} \succ \text{PASS (POSIX 0)}$$
    * **Functorial Translation Bridge ($\Phi : L \to E$):** The 5-element pre-ingress join-semilattice ($L = \{\text{PASS}, \text{PWC}, \text{CORRUPT}, \text{REFUSAL}, \text{BREACH}\}$) maps faithfully to $\text{Im}(\Phi) = \{0, 12, 30, 32, 40\}$.
    * **Endofunctorial Yield Invariant:** POSIX Exit 10 (`FREEZE`) operates strictly outside $\text{Im}(\Phi)$ as an internal runtime rate-limiting/scheduling clamp ($\tau_{\text{override}} \le 11.99\text{ ms}$). PWC is normatively locked exclusively to POSIX Exit 12.
-4. **Sovereign Constancy ($C_{\text{ops}} = 0$):** Zero operational drag. Do not introduce interactive prompts, un-bound retry loops, or ambient authority escalation.
+4. **Sovereign Constancy ($C_{\text{ops}} = 0$):** Zero operational drag. Do not introduce interactive prompts, unbound retry loops, or ambient authority escalation.
 
 ---
 
